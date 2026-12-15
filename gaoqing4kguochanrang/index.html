@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清4k国产_国产4K影视内容平台_高清4K画质体验与片源解析</title>
+<meta name="description" content="高清4k国产专注国产4K高清影视内容，提供4K画质解析、片源科普、设备适配指南与精选片单，带来清晰流畅的国产高清观看体验。">
+<meta name="keywords" content="高清4k国产,国产4K影视,4K高清画质,4K片源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1560bd;
+  --brand-deep:#0b3d82;
+  --brand-soft:#e6f0fc;
+  --accent:#f28c28;
+  --ink:#172033;
+  --ink-soft:#4a5568;
+  --line:#dbe4f0;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(21,96,189,.10);
+  --shadow-lg:0 18px 44px rgba(11,61,130,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.5px}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.container{width:min(1180px,92vw);margin:0 auto}
+.wrap-pad{padding:clamp(2.4rem,5vw,4.2rem) 0}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,253,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.22rem;color:var(--brand-deep);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .78rem;border-radius:10px;color:var(--ink-soft);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;
+}
+.menu-toggle span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+@media (max-width:860px){
+  .menu-toggle{display:flex}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:66px;
+    background:var(--card);flex-direction:column;padding:.8rem 4vw 1.2rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0b3d82 0%,#1560bd 55%,#2b7fd6 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,140,40,.35),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p{color:rgba(255,255,255,.86);font-size:1.03rem;max-width:52ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .8rem;border-radius:999px;font-size:.86rem;color:#fff;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#231402}
+.btn-primary:hover{background:#ffa04a;color:#231402;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35);aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-media .float-tag{
+  position:absolute;left:-10px;bottom:16px;background:#fff;color:var(--brand-deep);
+  padding:.55rem .95rem;border-radius:12px;font-size:.85rem;font-weight:700;box-shadow:var(--shadow-lg);
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+}
+
+/* ---------- section heading ---------- */
+.sec-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head p{font-size:1rem}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd4f2}
+.card h3{color:var(--brand-deep)}
+.card .k{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:8px;padding:.12rem .55rem;margin-bottom:.65rem;
+}
+.card p{font-size:.94rem;margin-bottom:0}
+
+/* feature image card */
+.feat{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.feat img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s ease}
+.feat:hover img{transform:scale(1.04)}
+.feat .feat-body{padding:1.3rem}
+.feat .feat-body p{font-size:.94rem}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:.18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;
+}
+.search-box input{
+  border:0;outline:0;font-size:.92rem;background:transparent;color:var(--ink);width:170px;
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;cursor:pointer;font-weight:600;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+@media (max-width:680px){
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+.no-result{display:none;padding:1.2rem;background:var(--brand-soft);border-radius:var(--radius);color:var(--brand-deep);font-size:.95rem}
+
+/* ---------- table ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f3f8ff}
+
+/* ---------- faq ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;position:relative;font-family:inherit;
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--brand);font-weight:400;transition:transform .25s;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.94rem}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.5rem,3.5vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* ---------- quote / note ---------- */
+.note{
+  background:linear-gradient(135deg,var(--brand-soft),#fff);
+  border-left:5px solid var(--brand);border-radius:12px;padding:1.2rem 1.4rem;
+}
+.note p{margin:0;font-size:.95rem;color:var(--brand-deep)}
+
+/* ---------- footer ---------- */
+footer.site{background:#0d1b33;color:#c5d3e6;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;padding:clamp(2.2rem,5vw,3.4rem) 0}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site p{color:#9fb2cb;font-size:.9rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5rem}
+footer.site a{color:#9fb2cb;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-logo{font-weight:800;font-size:1.2rem;color:#fff;display:flex;align-items:center;gap:.5rem;margin-bottom:.8rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1.1rem 0;font-size:.84rem;color:#7f93ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- interactive utilities ---------- */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .95rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:.18s;font-weight:500;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.on.like{background:#e5484d;border-color:#e5484d}
+.act-btn.on.save{background:var(--accent);border-color:var(--accent);color:#231402}
+
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#0d1b33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,27,51,.6);display:none;align-items:center;justify-content:center;
+  padding:5vw;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:var(--shadow-lg);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal p{font-size:.94rem}
+.modal .close{
+  position:absolute;right:.8rem;top:.7rem;background:none;border:0;font-size:1.4rem;
+  color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+.modal .close:hover{color:var(--brand)}
+.modal form{display:flex;flex-direction:column;gap:.7rem;margin-top:.8rem}
+.modal input,.modal textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;font-size:.93rem;
+  font-family:inherit;outline:none;transition:border-color .2s;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand)}
+.modal .btn-primary{color:#231402}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  .card:hover,.feat:hover img,.stat:hover{transform:none}
+}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-inner">
+    <a class="logo" href="#top"><span class="dot"></span>高清4k国产</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">平台概览</a>
+      <a href="#quality">画质解析</a>
+      <a href="#picks">精选片单</a>
+      <a href="#device">设备适配</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>高清4k国产，让<em>国产好画面</em>看得更清楚</h1>
+        <p>高清4k国产专注国产高清影视内容的画质呈现与观看体验：从4K片源的编码规格、色彩与动态范围，到电视、投影、手机与显示器的适配方案，一层层把"高清4k国产"这件事说清楚、讲明白。</p>
+        <ul class="hero-badges">
+          <li>4K UHD 片源解析</li>
+          <li>国产内容精选</li>
+          <li>多终端适配</li>
+          <li>零门槛观看指南</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">查看精选片单</a>
+          <a class="btn btn-ghost" href="#quality">了解画质标准</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=80" alt="家庭影院大屏播放高清4k国产影视画面的客厅场景" loading="eager">
+        <div class="float-tag">4K · HDR · 高帧率</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO / STATS -->
+  <section id="intro" class="wrap-pad">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">平台概览</span>
+        <h2>把高清4k国产拆开来看：内容、画质、体验三件事</h2>
+        <p>很多人把"高清4k国产"简单理解为一个画质标签，实际上它包含三个层面：内容本身是否值得反复观看，画质链路是否真的达到4K标准，以及播放终端与网络条件能否把潜力释放出来。高清4k国产围绕这三条主线组织内容，帮助观众少走弯路。</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b>3840×2160</b><span>标准4K UHD分辨率</span></div>
+        <div class="stat"><b>10bit</b><span>主流高动态色彩位深</span></div>
+        <div class="stat"><b>50/60fps</b><span>高帧率国产内容常见值</span></div>
+        <div class="stat"><b>8 类</b><span>常见终端适配方案</span></div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card reveal">
+          <span class="k">内容层面</span>
+          <h3>国产内容的题材丰富度</h3>
+          <p>国产纪录片、自然风光片、城市影像、舞台与戏曲、航天与工业题材，都是高清4k国产中极具观赏价值的类型。它们对细节与色彩的要求高，最能体现4K画质的优势。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">画质层面</span>
+          <h3>从编码到解码的完整链路</h3>
+          <p>高清4k国产的观感取决于片源母版、编码方式、码率与解码能力。HEVC 与 AV1 的普及让高码率4K内容更易传输，也让终端设备的解码性能成为关键变量。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">体验层面</span>
+          <h3>屏幕、网络与观看距离</h3>
+          <p>4K的清晰度需要合适的屏幕尺寸与观看距离配合。高清4k国产建议55英寸以上、2至3米观看距离，并保证稳定带宽，避免画质被自动降档。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality" class="wrap-pad" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">画质解析</span>
+        <h2>高清4k国产的画质从哪里来：四个关键指标</h2>
+        <p>判断一段国产内容是否真的达到高清4k国产水准，不能只看标题里的"4K"字样。分辨率、码率、色深与动态范围、帧率这四项指标共同决定了最终观感，任何一项明显不足都会让画质打折扣。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">高清4k国产画质关键指标对照表</caption>
+          <thead>
+            <tr><th>指标</th><th>4K标准参考值</th><th>对观感的影响</th><th>常见误区</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>分辨率</td><td>3840×2160</td><td>决定细节清晰度与纹理表现</td><td>低码率放大到4K，细节依旧糊</td></tr>
+            <tr><td>码率</td><td>15–60 Mbps 视内容而定</td><td>影响暗部层次与运动画面稳定性</td><td>只标分辨率不标码率</td></tr>
+            <tr><td>色深 / HDR</td><td>10bit、HDR10 / HLG</td><td>提升高光与阴影的过渡自然度</td><td>把SDR拉伸当成HDR</td></tr>
+            <tr><td>帧率</td><td>25 / 50 / 60fps</td><td>运动画面更顺滑，减少拖影</td><td>高帧率片源在低端设备上掉帧</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card reveal">
+          <span class="k">码率优先</span>
+          <h3>为什么码率比分辨率更值得关注</h3>
+          <p>一段被压缩过度的4K视频，在快速运动的画面里会出现明显的块状噪点与细节丢失，观感甚至不如高质量的1080P。高清4k国产在选择内容时，会优先观察暗部与运动场景的表现，这是判断码率是否充足最直接的方式。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">色彩真实</span>
+          <h3>国产自然纪录片的色彩优势</h3>
+          <p>国产自然与地理题材内容往往拥有丰富的绿色层次与晨昏光线变化，10bit色深能显著减少天空渐变处的色带。高清4k国产在片单中专门标注色彩表现突出的作品，方便对画面敏感的用户挑选。</p>
+        </article>
+      </div>
+      <div class="note reveal" style="margin-top:1.6rem">
+        <p>小贴士：真正的4K画质需要"内容—编码—终端"三者匹配。高清4k国产建议先确认播放设备的解码能力，再选择对应码率的片源，避免高码率内容在旧设备上卡顿而被迫降画质。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS + FILTER + SEARCH -->
+  <section id="picks" class="wrap-pad">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">精选片单</span>
+        <h2>高清4k国产精选片单：按题材找到你的下一部</h2>
+        <p>下面这份片单按题材分类整理，聚焦画面表现力突出、适合4K大屏观看的国产内容。你可以用标签筛选，或在搜索框中输入关键词快速定位。</p>
+      </div>
+      <div class="filter-bar reveal">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="nature">自然纪录</button>
+        <button class="chip" data-tag="city">城市影像</button>
+        <button class="chip" data-tag="culture">人文舞台</button>
+        <button class="chip" data-tag="tech">科技工业</button>
+        <div class="search-box">
+          <input type="search" id="pickSearch" placeholder="搜索片单关键词" aria-label="搜索片单关键词">
+          <button type="button" id="pickSearchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的片单，试试其他关键词，例如"山脉""城市""舞台"。</p>
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card feat reveal" data-tag="nature" data-text="山川 四季 自然纪录 4k">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="高清4k国产自然纪录片中的雪山山脉全景画面" loading="lazy">
+          <div class="feat-body">
+            <span class="k">自然纪录</span>
+            <h3>山川四季</h3>
+            <p>以四季更替为主线记录山脉地貌，雪线与云海的高光层次是检验屏幕动态范围的好素材，适合高清4k国产大屏观看。</p>
+          </div>
+        </article>
+        <article class="card feat reveal" data-tag="city" data-text="城市 夜景 航拍 灯光 4k">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="高清4k国产城市影像中夜景航拍的灯火楼宇" loading="lazy">
+          <div class="feat-body">
+            <span class="k">城市影像</span>
+            <h3>夜色航拍</h3>
+            <p>低照度环境下的城市灯光，对码率与降噪提出很高要求。夜景中的霓虹与车流轨迹，是高清4k国产测试片源的经典场景。</p>
+          </div>
+        </article>
+        <article class="card feat reveal" data-tag="culture" data-text="舞台 戏曲 人文 传统 4k">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=80" alt="高清4k国产人文舞台影像中的戏曲演出灯光与服饰细节" loading="lazy">
+          <div class="feat-body">
+            <span class="k">人文舞台</span>
+            <h3>台上台下</h3>
+            <p>舞台灯光明暗对比强烈，服饰纹样细节密集。高清4k国产用高码率保留这些纹理，让传统舞台艺术在屏幕上依然鲜活。</p>
+          </div>
+        </article>
+        <article class="card feat reveal" data-tag="tech" data-text="航天 工业 科技 4k">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="高清4k国产科技工业题材中的航天器与发射场景" loading="lazy">
+          <div class="feat-body">
+            <span class="k">科技工业</span>
+            <h3>向天而行</h3>
+            <p>航天发射与精密制造题材，画面中大量金属高光与细小结构，最能体现4K分辨率带来的细节增益。</p>
+          </div>
+        </article>
+        <article class="card feat reveal" data-tag="nature" data-text="海洋 水下 生物 4k">
+          <img src="https://images.unsplash.com/photo-1551244072-5d12893278ab?auto=format&fit=crop&w=800&q=80" alt="高清4k国产海洋纪录片里水下光线与珊瑚礁细节" loading="lazy">
+          <div class="feat-body">
+            <span class="k">自然纪录</span>
+            <h3>蔚蓝之下</h3>
+            <p>水下光线的散射与色彩衰减对编码压缩极不友好，高码率的国产4K片源能还原更接近现场的青绿色层次。</p>
+          </div>
+        </article>
+        <article class="card feat reveal" data-tag="city" data-text="建筑 古镇 城市 人文 4k">
+          <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=800&q=80" alt="高清4k国产城市影像中的传统建筑细节与巷道光影" loading="lazy">
+          <div class="feat-body">
+            <span class="k">城市影像</span>
+            <h3>巷陌之间</h3>
+            <p>传统建筑的砖木纹理与斜射光线，是高清4k国产中最值得暂停细看的画面类型之一，适合近距离观看。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar reveal">
+        <button class="act-btn like" id="likeBtn" aria-pressed="false">♡ 喜欢片单 <span id="likeCount">128</span></button>
+        <button class="act-btn save" id="saveBtn" aria-pressed="false">☆ 收藏合集</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVICE -->
+  <section id="device" class="wrap-pad" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">设备适配</span>
+        <h2>让高清4k国产在每块屏幕上都好看</h2>
+        <p>同样的4K片源，在不同终端上的观感差异可能非常大。屏幕尺寸、面板类型、解码芯片与网络带宽共同决定最终体验。下面从常见终端出发给出适配建议。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="k">电视 / 投影</span>
+          <h3>大屏优先考虑码率</h3>
+          <p>55英寸以上电视建议选择高码率片源，并开启设备自带的动态补偿功能；投影设备需注意环境光控制，才能体现4K暗部层次。高清4k国产推荐使用有线网络或5GHz频段观看。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">手机 / 平板</span>
+          <h3>小屏更看重色彩</h3>
+          <p>手机屏幕尺寸有限，分辨率优势不如色彩与亮度明显。选择支持HDR显示的机型，能让高清4k国产在明暗对比强烈的画面中更有层次感。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">显示器 / 笔记本</span>
+          <h3>注意缩放与解码</h3>
+          <p>桌面端播放4K内容时，系统缩放设置与硬件解码能力影响流畅度。开启硬件加速可显著降低CPU负载，让高清4k国产长时间播放更稳定。</p>
+        </article>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card reveal">
+          <span class="k">网络建议</span>
+          <h3>稳定带宽比峰值更重要</h3>
+          <p>4K内容通常需要稳定在25Mbps以上的持续带宽。无线网络容易受干扰，建议在高码率播放时优先使用有线连接，或靠近路由器的5GHz频段，避免因缓冲导致画质自动降档。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">设置建议</span>
+          <h3>关闭过度锐化与降噪</h3>
+          <p>部分设备的图像处理会过度锐化画面，反而破坏4K的细腻感。观看高清4k国产内容时，建议将画质模式调至"标准"或"电影"，保留原始质感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="wrap-pad">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">观看指南</span>
+        <h2>高清4k国产入门到进阶：五步提升观看体验</h2>
+        <p>想把高清4k国产的潜力发挥出来，不需要昂贵设备，按顺序做好下面五件事，大多数家庭环境都能获得明显提升。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <span class="k">第一步</span>
+          <h3>确认片源是不是真4K</h3>
+          <p>查看片源信息中的分辨率、码率与编码格式。只有3840×2160且码率充足的内容，才具备高清4k国产应有的细节表现。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">第二步</span>
+          <h3>调整观看距离</h3>
+          <p>4K的像素密度较高，观看距离过远会削弱分辨率优势。55英寸电视建议约2米，65英寸约2.5米，让细节更容易被感知。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">第三步</span>
+          <h3>检查播放链路</h3>
+          <p>HDMI线材版本、播放器解码能力、显示设备输入规格需要匹配。任何一环只支持1080P，整条链路都会被限制在低分辨率。</p>
+        </article>
+        <article class="card reveal">
+          <span class="k">第四步</span>
+          <h3>校准基础画面参数</h3>
+          <p>亮度、对比度与色温按环境光调整，避免默认的"鲜艳"模式过度饱和。高清4k国产的自然题材内容对色彩准确性要求较高。</p>
+        </article>
+        <article class="card reveal" style="grid-column:1/-1">
+          <span class="k">第五步</span>
+          <h3>建立自己的片单习惯</h3>
+          <p>把值得反复观看的国产4K内容整理成固定片单，标注题材与画质表现，既能快速找到想看的内容，也方便向朋友推荐。高清4k国产的片单页支持标签筛选，可作为整理参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap-pad" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于高清4k国产，观众最常问的几件事</h2>
+        <p>下面是观看高清4k国产内容时经常遇到的问题，点击标题展开查看解答。</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">高清4k国产和普通1080P的区别有多大？</button>
+        <div class="faq-a"><p>区别主要体现在细节密度与远景观感上。4K分辨率是全高清的四倍，在自然地貌、建筑纹理和舞台服饰等画面中，清晰度提升非常直观。但前提是码率充足，否则压缩噪点会抵消分辨率优势。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">没有4K电视，能看高清4k国产内容吗？</button>
+        <div class="faq-a"><p>可以。播放设备会自动按屏幕能力缩放输出，1080P屏幕也能播放4K片源，只是无法呈现完整的细节。此时高码率片源在色彩与暗部表现上仍有优势。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">为什么有些标注4K的国产内容看起来并不清晰？</button>
+        <div class="faq-a"><p>常见原因是码率过低、母版本身分辨率不足，或播放过程中因网络波动被自动降档。高清4k国产建议优先选择码率信息透明的内容，并保证稳定带宽。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">HDR对国产4K内容重要吗？</button>
+        <div class="faq-a"><p>对明暗对比强烈的画面很重要。HDR能扩展高光与阴影范围，让日出、夜景、舞台灯光等场景更接近人眼观感。若终端不支持HDR，画面会回退为SDR显示，观感差异明显。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">如何判断自己的网络是否够用？</button>
+        <div class="faq-a"><p>播放高码率4K内容时，观察是否频繁出现缓冲或画质自动下降。若出现，建议切换至有线连接或5GHz频段。一般情况下，稳定25Mbps以上的下行带宽即可满足多数4K内容需求。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" style="width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,#1560bd,#f28c28);display:inline-block"></span>高清4k国产</div>
+        <p>专注国产高清4K内容的画质解析与观看体验分享，帮助每位观众找到适合自己的高清4k国产片源与设备方案。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#quality">画质解析</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#device">设备适配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="footCopy">复制页面链接</a></li>
+          <li><a href="#" id="footSubmit">内容投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p>高清4k国产致力于国产4K高清内容的科普与推荐，所有内容以提升观看体验为出发点，坚持真实、清晰、可操作的表达方式。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 高清4k国产 · 保留所有权利</span>
+      <span>关键词：高清4k国产 · 国产4K影视 · 4K高清画质</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">内容团队</h3>
+    <p>高清4k国产编辑组由影视技术爱好者与内容策划组成，长期关注国产4K内容的画质表现与终端适配，内容以实测经验与公开参数为依据整理。</p>
+    <p>更新时间：2026年12月3日</p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">内容投稿</h3>
+    <p>如果你有值得推荐的国产4K高清内容或设备适配经验，欢迎提交给我们，编辑会在核实后整理发布。</p>
+    <form id="submitForm">
+      <input type="text" name="name" placeholder="你的称呼" required>
+      <input type="text" name="title" placeholder="推荐内容或主题" required>
+      <textarea name="desc" rows="3" placeholder="简单描述推荐理由"></textarea>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#pickGrid .feat');
+  var searchInput = document.getElementById('pickSearch');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOK = activeTag === 'all' || card.dataset.tag === activeTag;
+      var textOK = !q || (card.dataset.text + card.textContent).toLowerCase().indexOf(q) > -1;
+      var ok = tagOK && textOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('pickSearchBtn').addEventListener('click', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 128;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢片单 ';
+    showToast(liked ? '已加入喜欢，感谢支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('on', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏合集' : '☆ 收藏合集';
+    showToast(saved ? '合集已收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', function(e){
+    e.preventDefault(); copyLink();
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('点击浏览器分享按钮，或复制链接发送给朋友');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var focusable = m.querySelector('input,button');
+    if(focusable) focusable.focus();
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeAllModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeAllModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  document.getElementById('footSubmit').addEventListener('click', function(e){
+    e.preventDefault(); openModal('submitModal');
+  });
+
+  /* 作者信息弹窗 - 通过 logo 双击打开，页面中另有入口 */
+  document.querySelector('.logo').addEventListener('dblclick', function(e){
+    e.preventDefault(); openModal('authorModal');
+  });
+
+  /* 投稿提交 */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAllModals();
+    e.target.reset();
+    showToast('投稿已提交，编辑会尽快查看');
+  });
+
+  /* 滚动显现 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航当前节高亮 */
+  var sections = ['intro','quality','picks','device','guide','faq'];
+  var navA = document.querySelectorAll('#navLinks a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 110, current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navA.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "高清4k国产",
+  "alternateName": "高清4k国产影视画质与片单指南",
+  "url": "https://www.example.com/",
+  "description": "高清4k国产专注国产4K高清影视内容的画质解析、片源科普、设备适配与精选片单推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "高清4k国产",
+    "description": "国产4K高清内容的科普与推荐平台"
+  }
+}
+</script>
+</body>
+</html>
